@@ -1,4 +1,4 @@
-🚀 Drone Mission QR System (Teknofest Ready)
+🚀 Drone Mission QR System (Teknofest Ready)<br>
 Bu proje, İHA (Drone) sürüleri için dinamik görev komutları içeren QR kodlar oluşturmak ve bu kodları yönetmek için tasarlanmıştır. Özellikle Teknofest Sürü İHA Yarışması standartlarına uygun olarak 6 farklı kompleks görev setini destekler.
 
 📋 Proje Özellikleri
